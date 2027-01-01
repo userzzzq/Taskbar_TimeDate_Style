@@ -11,6 +11,12 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。
 
 提供两个版本：英文星期（3字母缩写）、中文星期（周一、周二……）。
 
+如果需要开机自启动，将exe文件复制到以下路径即可：
+
+"%AppData%\Microsoft\Windows\Start Menu\Programs\Startup"
+
 ▼截图预览：
 
 <img width="451" height="159" alt="PixPin_2027-01-01_13-27-10" src="https://github.com/user-attachments/assets/b3758c87-6262-49e5-96cc-ceee1a9f12b6" />
+
+
