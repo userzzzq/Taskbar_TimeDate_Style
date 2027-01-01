@@ -20,11 +20,17 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。
 
 "%AppData%\Microsoft\Windows\Start Menu\Programs\Startup"
 
-▼截图预览：
+▼中文星期：
 
 <img width="447" height="165" alt="PixPin_2027-01-01_20-57-17" src="https://github.com/user-attachments/assets/b62f9cd1-128e-4cb9-b5bf-f97d7930e5ac" />
 
 
+▼英文星期：
+
+<img width="440" height="160" alt="英文截图" src="https://github.com/user-attachments/assets/8c7f2046-3f30-40f3-b336-44d39a646e7b" />
+
+
+▼托盘菜单：
 
 <img width="488" height="338" alt="PixPin_2027-01-01_20-56-48" src="https://github.com/user-attachments/assets/8d1679e1-2e9b-4920-9666-578fca829fdc" />
 
