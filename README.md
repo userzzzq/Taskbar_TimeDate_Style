@@ -7,9 +7,14 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。
 
 实现：调整Windows11任务栏时间区域的样式，上下两行，上行是时间（时:分:秒），下行是日期（m-d）和星期，字体用Arial，16px，整体左右居中+上下居中。
 
-软件没有主界面，打开软件后会常驻系统托盘，右键菜单有三项：1、浅色文字（#EEEEEE），2、黑色文字，3、退出。退出软件（或强制结束进程）后会恢复Win11默认的时间日期样式。
+软件没有主界面，打开软件后会常驻系统托盘，退出软件（或强制结束进程）后会恢复Win11默认的时间日期样式。
 
-提供两个版本：英文星期（3字母缩写）、中文星期（周一、周二……）。
+托盘右键菜单有5条如下。菜单用深色模式。用一个蓝色小圆点表示当前处于哪一项菜单状态。
+- 浅色文字 Light text on taskbar
+- 黑色文字 Dark text on taskbar
+- 中文星期 Weekday in Chinese
+- 英文星期 Weekday in English
+- 退出 Exit
 
 如果需要开机自启动，将exe文件复制到以下路径即可：
 
@@ -17,6 +22,13 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。
 
 ▼截图预览：
 
-<img width="451" height="159" alt="PixPin_2027-01-01_13-27-10" src="https://github.com/user-attachments/assets/b3758c87-6262-49e5-96cc-ceee1a9f12b6" />
+<img width="447" height="165" alt="PixPin_2027-01-01_20-57-17" src="https://github.com/user-attachments/assets/b62f9cd1-128e-4cb9-b5bf-f97d7930e5ac" />
+
+<img width="488" height="338" alt="PixPin_2027-01-01_20-56-48" src="https://github.com/user-attachments/assets/8d1679e1-2e9b-4920-9666-578fca829fdc" />
+
+
+
+
+
 
 
