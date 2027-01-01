@@ -9,7 +9,7 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。
 
 软件没有主界面，打开软件后会常驻系统托盘，退出软件（或强制结束进程）后会恢复Win11默认的时间日期样式。
 
-托盘右键菜单有5条如下。菜单用深色模式。用一个蓝色小圆点表示当前处于哪一项菜单状态。
+托盘右键菜单有5条如下。菜单用深色模式。用蓝色小圆点表示当前处于哪一项菜单状态。
 - 浅色文字 Light text on taskbar
 - 黑色文字 Dark text on taskbar
 - 中文星期 Weekday in Chinese
@@ -23,6 +23,8 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。
 ▼截图预览：
 
 <img width="447" height="165" alt="PixPin_2027-01-01_20-57-17" src="https://github.com/user-attachments/assets/b62f9cd1-128e-4cb9-b5bf-f97d7930e5ac" />
+
+
 
 <img width="488" height="338" alt="PixPin_2027-01-01_20-56-48" src="https://github.com/user-attachments/assets/8d1679e1-2e9b-4920-9666-578fca829fdc" />
 
