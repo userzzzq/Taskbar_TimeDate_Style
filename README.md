@@ -20,7 +20,8 @@ EXE单文件便携版，体积不到1MB，占用内存2MB。做这个软件的�
 
 ▼托盘菜单：
 
-![Uploading PixPin_2027-01-02_10-24-11.jpg…]()
+<img width="519" height="630" alt="PixPin_2027-01-02_10-24-11" src="https://github.com/user-attachments/assets/bc987974-d8f2-4f19-a19b-b0e89898c65f" />
+
 
 
 
